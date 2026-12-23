@@ -266,6 +266,18 @@ section { position: relative; display: flow-root }
 .cta { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center }
 .contact { display: grid; gap: 3rem; padding-block: 5rem 7rem } @media (min-width: 900px) { .contact { grid-template-columns: 1fr 1.2fr; gap: 6rem } } .contact-line { font-size: clamp(2.4rem, 4.6vw, 4.6rem) }
 form { display: grid; gap: 1.6rem 2rem } @media (min-width: 600px) { form { grid-template-columns: 1fr 1fr } .full, form .btn { grid-column: 1/-1 } } form label { font-size: .95rem; color: #b5c8f2; display: block } form input, form textarea { display: block; width: 100%; margin-top: .3rem; padding: .7rem 0; background: none; border-bottom: 1.5px solid #7fabff88; color: #fff; font-size: 1.15rem; border-radius: 0 } form input:focus, form textarea:focus { outline: none; border-color: #fff; box-shadow: 0 1.5px 0 #fff } form .btn { justify-self: start } .form-msg { grid-column: 1/-1; min-height: 1.6em; font-weight: 540 } .form-msg.err { color: #ffd9a0 } .form-msg.ok { color: #a9e8cf }
+/* ---- Films ---- */
+.film-with { display: flex; align-items: center; gap: 1rem; margin-top: 1.4rem; color: var(--dim) } .film-with svg { height: 3.6rem; width: auto; color: #071a45 }
+.films { display: grid; gap: 1.4rem 1.6rem } .film-main { min-width: 0 }
+.film-stage { position: relative; aspect-ratio: 16/9; background: #071640; overflow: hidden } .film-stage > * { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block } .film-stage img { width: 100%; height: 100%; object-fit: cover }
+.film-go { position: absolute; left: 0; bottom: 0; display: flex; align-items: center; gap: .8rem; min-height: 3.4rem; padding: 0 1.5rem; background: var(--color-dura); color: #fff; font-weight: 560; transition: padding .25s } .film-go i { border: solid transparent; border-width: 8px 0 8px 13px; border-left-color: #fff } .film-stage > :hover .film-go { padding-right: 2.6rem }
+.film-cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 2rem; margin-top: 1rem; color: var(--dim) } .film-cap b { color: var(--ink); font-weight: 560 } .film-cap a { color: var(--color-dura); text-decoration: underline; text-underline-offset: .2em }
+.film-list button { display: grid; grid-template-columns: 7.2rem 1fr; gap: 1rem; align-items: center; width: 100%; text-align: left; padding: .5rem 0; border-top: 1px solid var(--line); font-size: .95rem; color: var(--dim) } .film-list img { aspect-ratio: 16/9; width: 100%; object-fit: cover; outline: 0 solid var(--color-dura) } .film-list b { display: block; color: var(--ink); font-size: 1.05rem; font-weight: 540; line-height: 1.25 }
+.film-list button:hover b, .film-list [aria-pressed=true] b { color: var(--color-dura) } .film-list [aria-pressed=true] img { outline-width: 3px }
+.film-idea { padding-top: clamp(3.5rem, 6vw, 6rem) } .film-idea ul { display: grid; gap: 1.6rem } .film-idea li b { font-size: 1.25rem; font-weight: 560 } .film-idea li p { color: var(--dim); margin-top: .35rem; max-width: 26rem }
+@media (min-width: 700px) { .film-idea ul { grid-template-columns: repeat(3, 1fr) } }
+@media (min-width: 1000px) { .films { grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr) } }
+
 /* ---- Our work ---- */
 .works { display: grid; grid-auto-flow: dense; grid-template-columns: repeat(2, 1fr); gap: 2.2rem 1rem }
 .works li { grid-column: span 2; min-width: 0 } .works .wk-s, .works .wk-p { grid-column: span 1 }

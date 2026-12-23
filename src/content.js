@@ -25,6 +25,7 @@ export const chapters = [
   { id: 'touchpoints', name: 'Every touchpoint', tone: 'blue' },
   { id: 'deliverables', name: 'What Dura delivers', tone: 'mist' },
   { id: 'work', name: 'Our work', tone: 'navy' },
+  { id: 'films', name: 'Films', tone: 'mist' },
   { id: 'journey', name: 'The journey', tone: 'graphite' },
   { id: 'why', name: 'Why Dura', tone: 'blue' },
   { id: 'closing', name: 'Start', tone: 'clear' },
@@ -197,7 +198,7 @@ export const deliverables = {
   groups: [
     { name: 'Brand strategy', kind: 'strategy', items: ['Brand discovery and research', 'Positioning and differentiation', 'Brand purpose and values', 'Target audience', 'Brand personality', 'Messaging and tagline'] },
     { name: 'Brand identity', kind: 'identity', items: ['Logo design and variations', 'Colour palette', 'Typography system', 'Graphic elements', 'Visual language', 'Brand guidelines', 'Stationery design'] },
-    { name: 'Communication and collateral', kind: 'collateral', items: ['Product catalogue', 'Company profile', 'Product labels and tags', 'Packaging design', 'Marketing creatives', 'Presentation templates', 'Digital brand assets'] },
+    { name: 'Communication and collateral', kind: 'collateral', items: ['Product catalogue', 'Company profile', 'Product labels and tags', 'Packaging design', 'Marketing creatives', 'Presentation templates', 'Digital brand assets', 'Brand and corporate films, with SDS Films'] },
     { name: 'Website design and revamp', kind: 'website', items: ['Website strategy and structure', 'UI/UX design', 'Homepage and inner pages', 'Product listing and detail pages', 'Responsive design', 'Enquiry and conversion experience', 'Development and deployment, subject to agreed scope'] },
   ],
 }
@@ -218,6 +219,28 @@ export const work = {
     { id: 'vision-aqua', name: 'Vision Aqua Tech', kind: 'Company profile', size: 'p' },
     { id: 'relearn', name: 'Relearn School', kind: 'Brochure', size: 'w' },
     { id: 'sound-minds', name: 'Sound Minds', kind: 'Flyer and brochure', size: 'p', focus: 'top' },
+  ],
+}
+
+// `host` is file (public/film/<id>.mp4), youtube or instagram; the last two need the `video` id from their link. Stills: public/img/film.
+export const films = {
+  title: 'We put brands on film too.',
+  body: 'Dura makes brand films and corporate films in collaboration with SDS Films. Script, shoot, drone, edit and sound come from one crew.',
+  partner: 'In collaboration with',
+  list: [
+    { id: 'asal', name: 'ASAL Aluminium Formwork', kind: 'Brand film', host: 'file', text: 'The people and the factory floor behind an aluminium formwork maker.' },
+    { id: 'wellkinrim', name: 'Wellkinrim', kind: 'Corporate film', host: 'file', text: 'Engineering, testing and precision, told through the product.' },
+    { id: 'thinkgas', name: 'THINK Gas', kind: 'Corporate film', host: 'youtube', video: 'KAOV5sMDWP8', text: 'A customer explains what changed after moving to piped natural gas.' },
+    { id: 'vatio-solar', name: 'Vatio rooftop solar', kind: 'Project film', host: 'file', text: 'A 250 kW rooftop plant, followed on site and from the air.' },
+    { id: 'qpo-story', name: 'QPO brand story', kind: 'Animated brand film', host: 'file', text: 'How a shared ride works, from the rider\'s side.' },
+    { id: 'qpo-product', name: 'QPO product motion', kind: 'Animated product film', host: 'file', text: 'The same service, explained for drivers.' },
+    { id: 'vee-aura', name: 'Vee Aura Interiors', kind: 'Interior film', host: 'instagram', video: 'DZUw5i8pGPw', text: 'A vertical walkthrough made for Instagram.' },
+  ],
+  ideaTitle: 'What we would film for Steel in Style',
+  ideas: [
+    { name: 'Corporate film', text: 'Laser cutting, powder coating and assembly, so buyers can see how the furniture is made.' },
+    { name: 'Brand film', text: 'Finished kitchens, wardrobes and workspaces, with the people who use them.' },
+    { name: 'Short reels', text: 'Cut from the same shoot for Instagram, WhatsApp and the new website.' },
   ],
 }
 
@@ -251,5 +274,5 @@ export const closing = {
   start: 'Start the project', book: 'Book a conversation',
   line: 'Dura builds brands that stand strong.',
   footer: 'Dura. Brand Building System.',
-  credit: 'Product photographs and the current logo belong to Steel in Style and come from steelinstyle.in. New Steel in Style designs shown are concepts by Dura. Client names and logos in Our work belong to their owners.',
+  credit: 'Product photographs and the current logo belong to Steel in Style and come from steelinstyle.in. New Steel in Style designs shown are concepts by Dura. Client names, logos and films belong to their owners.',
 }
